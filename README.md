@@ -1,6 +1,6 @@
 # Revive
 
-**🏆 Winner at Google DeepMind Gemini 4 Argon Hackathon - Best Use of Managed Agents**
+**🏆 Winner at Google DeepMind Gemini 4 Argon Hackathon - Best Use of Managed Agents ($5k)**
 
 Revive games that can no longer be played. Agents find surviving gameplay footage, watch all of it, and rebuild the game as a multiplayer browser game, then playtest it until it is fun and high in fidelity.
 
